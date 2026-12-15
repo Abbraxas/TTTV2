@@ -9,5 +9,5 @@
     "SUPPORT_GROUP": {"description": "Support group link or @username", "required": false},
     "GAME_IMAGE": {"description": "1 = live image, 0 = text only", "value": "1", "required": false}
   },
-  "buildpacks": [{"url": "heroku/python"}],
+  "buildpacks": [{"url": "heroku/python"}]
 }
